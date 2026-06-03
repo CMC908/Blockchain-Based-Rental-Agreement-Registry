@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Chisenga Mukwala\\Documents\\School\\4 Year 2\\Cryptography and Applications\\Assignmnet\\rental-registry\\contracts\\RentalAgreementRegistry.sol": {
+      "lastModificationDate": 1774124414104,
+      "contentHash": "b4cbf88c113fdfa5add36187309f3cdb",
+      "sourceName": "contracts/RentalAgreementRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "RentalAgreementRegistry"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "rental-agreement-registry",
+  "version": "1.0.0",
+  "description": "Decentralized rental agreement registry on Ethereum",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:ganache": "npx hardhat run scripts/deploy.js --network ganache",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network hardhat",
+    "node": "npx hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.22.0"
+  },
+  "type": "module"
+}
